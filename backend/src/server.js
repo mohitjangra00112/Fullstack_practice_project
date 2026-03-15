@@ -1,5 +1,8 @@
 const app = require("./app");
 
-app.listen(4000 , ()=>{
+const sequelize = require("./config/db_connection");
+
+
+app.listen(process.env.PORT , ()=>{
     console.log("server is listening");
 })
