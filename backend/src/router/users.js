@@ -1,5 +1,5 @@
 const express = require("express");
-const router = express.router();
+const router = express.Router();
 
 
 // get users 
@@ -9,6 +9,9 @@ router.get("/" , (req,res) =>{
 })
 
 
+router.get("/file",(req,res)=>{
+    res.sendFile("/html/index.html");
+})
 
 
 
